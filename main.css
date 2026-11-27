@@ -1,0 +1,73 @@
+body{
+    background-color: #afeeee;
+}
+
+h2{
+   background-color: #ff5959;
+}
+a{
+    color: brown;
+
+}
+nav ul{
+    background-color: #ff3647;
+    border-style: double;
+    border-color: #c71585;
+    border-width: 4px;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+nav ul li{
+    list-style-type: none;
+    display: inline;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: #FFEFD5;
+
+
+}
+nav ul li a{
+    text-decoration: none;
+    color: #880055;
+    
+}
+nav ul li a :hover{
+    animation-name: glowPulse;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+
+}
+img{
+    width: 200px;
+    border-radius: 30px;
+    border: 2px solid white;
+
+}
+img:hover{
+    border: 2px dashed navy;
+}
+div{
+    position: relative;
+
+    padding-bottom: 40px;
+}
+table,th,td{
+    border: 1px solid honeydew;
+    border-collapse: collapse;
+    
+}
+tr{
+    background-color: palegoldenrod;
+}
+th,td{
+    vertical-align: top;
+    text-align: left;
+    padding: 5px;
+    color: purple;
+}
+iframe{
+    position: absolute;
+    width: 100px;
+    width: 100px;
+}
